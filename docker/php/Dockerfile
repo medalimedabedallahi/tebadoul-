@@ -8,7 +8,7 @@
 # Les images de base sont epinglees par digest ; Dependabot (docker) propose les mises a jour.
 # Build : docker build -f docker/php/Dockerfile --target production -t badal-app:local .
 
-FROM php:8.5-fpm-alpine@sha256:ce1dcc234879feab0f309100e55e89e7cf21b9085e76de2a03a8240cec02751e AS base
+FROM php:8.6-fpm-alpine@sha256:31d659619113bbf45ca69dfb04c7220f095c2b814d58ea373204aaa237eeb2a1 AS base
 
 RUN apk add --no-cache \
         icu-data-full \
